@@ -1,0 +1,43 @@
+# Build outputs, dependencies and test artifacts
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/coverage/
+**/TestResults/
+artifacts/
+
+# Local configuration; keep sanitized examples in the repository
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/appsettings.[Ll]ocal.json
+**/appsettings.*.[Ll]ocal.json
+**/secrets.json
+
+# Private certificates and keys
+*.pfx
+*.p12
+*.key
+
+# IDE and machine-specific files
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
