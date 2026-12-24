@@ -205,8 +205,6 @@ Abra http://localhost:5173. O Vite encaminha `/api` para http://localhost:5080. 
 
 ## Testes e cobertura
 
-Os resultados executados, percentuais de cobertura e limites da verificação estão em [docs/VALIDACAO.md](docs/VALIDACAO.md).
-
 ```powershell
 cd backend
 dotnet test --collect:"XPlat Code Coverage" --settings coverage.runsettings --results-directory TestResults
